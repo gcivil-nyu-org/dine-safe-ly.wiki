@@ -19,6 +19,9 @@ Administrators are product owners and development team in charge of maintaining 
 ***
 
 # Epics
+## Account Creation - User
+* As a user, I want to be able to create an account so that I can save search history and preferences.
+* As a user, I want to be able to receive personalized recommendations based on preferences.
 
 ## Search Functionality - User
 * As a user, I want to be able to search/filter for a list of COVID-compliant restaurants by attributes.
@@ -26,9 +29,8 @@ Administrators are product owners and development team in charge of maintaining 
 ## Map Overlay of Restaurants - User
 * As a user, I want to be able to view COVID-compliant restaurants on a map overlay.
 
-## Account Creation - User
-* As a user, I want to be able to create an account so that I can save search history and preferences.
-* As a user, I want to be able to receive personalized recommendations based on preferences.
+## User Feedback - User
+* As a user, I want to be able to offer feedback on the implementation of an establishment's safety measures.
 
 ## Account Management - Admin
 * As an administrator, I want to allow users to create and update accounts.
