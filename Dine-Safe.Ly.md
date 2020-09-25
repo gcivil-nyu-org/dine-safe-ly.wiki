@@ -1,12 +1,8 @@
-Welcome to the dine-safe-ly wiki!
-
-
-First Version of Context Diagram:
+Welcome to the Dine Safe.ly wiki!
 
 ![](https://github.com/gcivil-nyu-org/dine-safe-ly/blob/develop/Diagram.png)
 
 ***
-
 
 # **Personas**
 
