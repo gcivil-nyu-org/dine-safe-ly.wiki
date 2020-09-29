@@ -1,6 +1,5 @@
-Welcome to the Dine Safe.ly wiki!
 
-![](https://github.com/gcivil-nyu-org/dine-safe-ly/blob/develop/EpicDiagram.png)
+![](https://github.com/gcivil-nyu-org/dine-safe-ly/blob/develop/HighLevelContextDiagram.png)
 
 ***
 
