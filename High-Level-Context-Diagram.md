@@ -6,11 +6,13 @@ Welcome to the Dine Safe.ly wiki!
 
 # **Personas**
 
+## **Administrators**
+Administrators are product owners and development team in charge of maintaining the project.
+
 ## **Users**
 Users are residents of NYC who are looking for restaurants that are COVID-compliant.
 
-## **Administrators**
-Administrators are product owners and development team in charge of maintaining the project.
+
 
 ***
 
@@ -23,21 +25,24 @@ Administrators are product owners and development team in charge of maintaining 
 
 ## Yelp and 3rd-party API Integration - Admin
 * As an administrator, I want to match NYC Restaurant Inspection data with Yelp API and any other 3rd-party data sets.
-## Account Creation - User
+
+## Account Administrative - Admin
+* As an administrator, I want to allow users to create and update accounts.
+* As an administrator, I want to validate user credentials.
+
+## User Account Management - User
 * As a user, I want to be able to create an account so that I can save search history and preferences.
 * As a user, I want to be able to receive personalized recommendations based on preferences.
 
 ## Search Functionality - User
 * As a user, I want to be able to search/filter for a list of COVID-compliant restaurants by attributes.
 
-## Map Overlay of Restaurants - User
+## View Map Overlay - User
 * As a user, I want to be able to view COVID-compliant restaurants on a map overlay.
 
-## User Feedback - User
+## User-Submitted Safety Feedback Features - User
 * As a user, I want to be able to offer feedback on the implementation of an establishment's safety measures.
 
-## Account Management - Admin
-* As an administrator, I want to allow users to create and update accounts.
-* As an administrator, I want to validate user credentials.
+
 
 
