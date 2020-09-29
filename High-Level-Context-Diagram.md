@@ -15,6 +15,14 @@ Administrators are product owners and development team in charge of maintaining 
 ***
 
 # Epics
+## NYC Open Restaurant Database Management - Admin
+* As an administrator, I want to create a database containing restaurant data points, and inspection details.
+* As an administrator, I want to preprocess and clean the data set.
+* As an administrator, I want to update the database on a regular basis to maintain the latest inspection details.
+* As an administrator, I want to parse a processed database so that I may identify and extract meaningful data points.
+
+## Yelp and 3rd-party API Integration - Admin
+* As an administrator, I want to match NYC Restaurant Inspection data with Yelp API and any other 3rd-party data sets.
 ## Account Creation - User
 * As a user, I want to be able to create an account so that I can save search history and preferences.
 * As a user, I want to be able to receive personalized recommendations based on preferences.
@@ -32,8 +40,4 @@ Administrators are product owners and development team in charge of maintaining 
 * As an administrator, I want to allow users to create and update accounts.
 * As an administrator, I want to validate user credentials.
 
-## Data Management - Admin
-* As an administrator, I want to create/update a database containing restaurants that have passed COVID-19 inspection.
 
-## Yelp/Database Matching - Admin
-* As an administrator, I want to match NYC Restaurant Inspection data with Yelp API business identifiers.
