@@ -1,5 +1,5 @@
 
-![](https://raw.githubusercontent.com/gcivil-nyu-org/dine-safe-ly/develop/HighLevelContextDiagram.png)
+![](https://github.com/gcivil-nyu-org/dine-safe-ly/blob/3abd68f855b084baff83dc8b600eb648686e2bdb/HighLevelContextDiagram.png)
 
 ***
 
