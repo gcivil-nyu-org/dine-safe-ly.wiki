@@ -1,5 +1,4 @@
 
-![](https://github.com/gcivil-nyu-org/dine-safe-ly/blob/3abd68f855b084baff83dc8b600eb648686e2bdb/HighLevelContextDiagram.png)
 
 ***
 
@@ -16,11 +15,8 @@ Users are residents of NYC who are looking for restaurants that are COVID-compli
 ***
 
 # Epics
-## NYC Open Restaurant Database Management - Admin
-* As an administrator, I want to create a database containing restaurant data points, and inspection details.
-* As an administrator, I want to preprocess and clean the data set.
-* As an administrator, I want to update the database on a regular basis to maintain the latest inspection details.
-* As an administrator, I want to parse a processed database so that I may identify and extract meaningful data points.
+## Provide most recent information - Admin
+* As an administrator, I want to provide the most recent data so that users may make informed decisions.
 
 ## Yelp and 3rd-party API Integration - Admin
 * As an administrator, I want to match NYC Restaurant Inspection data with Yelp API and any other 3rd-party data sets.
