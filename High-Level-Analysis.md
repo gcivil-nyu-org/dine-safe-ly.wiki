@@ -1,4 +1,4 @@
-
+![](https://raw.githubusercontent.com/gcivil-nyu-org/dine-safe-ly/develop/HighLevelContextDiagram.png)
 
 ***
 
